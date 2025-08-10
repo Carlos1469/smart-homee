@@ -1,0 +1,44 @@
+.temperature-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+.temperature-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+  padding: 2rem;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.temperature-card h2 {
+  color: #fff;
+  margin-bottom: 1rem;
+}
+
+.fetch-btn {
+  background: #00c6ff;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  color: white;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.fetch-btn:hover {
+  background: #0072ff;
+  transform: scale(1.05);
+}
+
+.temperature-value {
+  margin-top: 1rem;
+  font-size: 1.5rem;
+  color: #fff;
+  font-weight: bold;
+}
